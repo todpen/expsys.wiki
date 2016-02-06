@@ -1,1 +1,3 @@
+What is expsys?
+---
 As stated previously in the README.md, this Garry's mod framework is meant to provide a way for a developer to build a game mode with an experience system that is fully customizable. The ability for this framework to adapt to any game mode comes form the fact that it is simple and compact. All functions are straightforward functions such as adding experience and levels, which are meant to be combined with other components to create a fully functioning game mode. The relational database system for keeping track of all the data (e.x:SteamID, experience, levels ) is the default one for Garry's Mod, SQLite.
