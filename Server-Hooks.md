@@ -1,26 +1,28 @@
 Server Side Hooks
 ---
+- **PlayerLevelUp**
+    - Called whenever the player levels up through the addition of experience.
 - **XPSYS.InitializeXPTable()**
-    -
+    - Called when the GM:Initialize hook is called. It makes sure that the system initializes the same time as the server.
 - **XPSYS.InitializePlayerInfo()**
-    -
+    - Called when the GM:PlayerInitialSpawn hook is called. Initializes the player's client when he initially loads.
 - **XPSYS.AddXP()**
-    -
+    - Adds experience to the player's current experience.
 - **XPSYS.SetXP()**
-    -
+    - Sets the experience of the player.
 - **XPSYS.AddLevels()**
-    -
+    - Adds levels to the player.
 - **XPSYS.SetLevel()**
-    -
+    - Sets the current level of the player to a value
 - **XPSYS.GetLevel()**
-    -
+    - Returns the level of the player
 - **XPSYS.GetXP()**
-    -
+    - Returns the experience of the player
 - **XPSYS.isPlayerMaxLevel()**
-    -
+    - Returns weather the player is the maxiumim level.
 - **XPSYS.UpdateThroughXP()**
-    -
+    - Updates the players experience and also takes into account leveling. Called from AddXP and SetXP.
 - **XPSYS.UpdateThroughLevel()**
-    -
+    - Updates the players level. Called from AddLevels and SetLevel.
 - **XPSYS.UpdateClient()**
-    -
+    - Sends the data to the client.
