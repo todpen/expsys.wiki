@@ -1,2 +1,2 @@
-- [Hooks](Server Hooks)
-- [Function](Server Functions)
+- [Hooks](Client Hooks)
+- [Function](Client Functions)
