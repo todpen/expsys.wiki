@@ -1,5 +1,4 @@
-- [About](About)
-- [Design](Design)
+- [Design and General Info](Design and General Info)
 - [Client](Client)
     - [Hooks](Client Hooks)
     - [Functions](Client Functions)
