@@ -1,0 +1,26 @@
+Server Side Hooks
+---
+- **XPSYS.InitializeXPTable()**
+    -
+- **XPSYS.InitializePlayerInfo()**
+    -
+- **XPSYS.AddXP()**
+    -
+- **XPSYS.SetXP()**
+    -
+- **XPSYS.AddLevels()**
+    -
+- **XPSYS.SetLevel()**
+    -
+- **XPSYS.GetLevel()**
+    -
+- **XPSYS.GetXP()**
+    -
+- **XPSYS.isPlayerMaxLevel()**
+    -
+- **XPSYS.UpdateThroughXP()**
+    -
+- **XPSYS.UpdateThroughLevel()**
+    -
+- **XPSYS.UpdateClient()**
+    -
