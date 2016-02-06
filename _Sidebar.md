@@ -1,4 +1,4 @@
-- [Home](Design and General Info)
+- [Design and General Info](Home)
 - [Client](Client)
     - [Hooks](Client Hooks)
     - [Functions](Client Functions)
