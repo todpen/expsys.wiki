@@ -1,0 +1,26 @@
+Server Side Functions
+---
+- **XPSYS.InitializeXPTable()**
+    - Checks if the XP Table exists. If it does not the it is created in the SQLite database.
+- **XPSYS.InitializePlayerInfo( ply )**
+    - When the player loads, and initially spawns, he is loaded with his respective stats if he has any in the database. If not they are created for him.
+- **XPSYS.AddXP( ply, xp )**
+    - Adds "xp" amount of experience to the players current experience.
+- **XPSYS.SetXP( ply, xp )**
+    - Sets the players experience equal to "xp".
+- **XPSYS.AddLevels( ply, levels )**
+    - Adds "levels" levels to 
+- **XPSYS.SetLevel( ply, level )**
+    - Sets the current level of the player to "level".
+- **XPSYS.GetLevel( ply )**
+    - Returns the level of the player.
+- **XPSYS.GetXP( ply )**
+    - Returns the experience of the player.
+- **XPSYS.isPlayerMaxLevel( ply )**
+    - Returns weather the player is the maximum level.
+- **XPSYS.UpdateThroughXP( ply, xp )**
+    - Updates the players experience and also takes into account leveling. This is an internal utility function and not meant to be used from outside of the experience framework.
+- **XPSYS.UpdateThroughLevel( ply, level )**
+    - Updates the players level. This is an internal utility function and not meant to be used from outside of the experience framework.
+- **XPSYS.UpdateClient( ply, xp, level )**
+    - Sends the data to the client through a messege under the name of "UpdateClient".
