@@ -21,8 +21,8 @@ Server Side Hooks
 - **XPSYS.isPlayerMaxLevel()**
     - Returns weather the player is the maxiumim level.
 - **XPSYS.UpdateThroughXP()**
-    - Updates the players experience and also takes into account leveling. Called from AddXP and SetXP.
+    - Updates the players experience and also takes into account leveling. This is an internal utility function and not is not meant to be hooked onto from outside of the experience framework.
 - **XPSYS.UpdateThroughLevel()**
-    - Updates the players level. Called from AddLevels and SetLevel.
+    - Updates the players level. This is an internal utility function and not is not meant to be hooked onto from outside of the experience framework.
 - **XPSYS.UpdateClient()**
     - Sends the data to the client.
